@@ -244,6 +244,18 @@ cd wordpress-to-rag-pipeline
 pip install -r requirements.txt
 ```
 
+### Run the tests
+
+After installing the requirements, run these commands from the repository root:
+
+```bash
+python -m pip install pytest
+python -m pytest -q
+```
+
+The tests use synthetic HTML and temporary files. They do not need a live
+WordPress site, network access, or a downloaded collection.
+
 ### Quick Start: Full Pipeline
 
 ```bash
